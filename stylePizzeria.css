@@ -4,22 +4,51 @@ body {
   background-color: #1a1a1a;
   color: #fff;
   font-family: "Inter", sans-serif;
+
+  --primary-color: #ff3030;
+  --text-color: #ddd;
 }
 .navigation {
   display: flex;
   justify-content: center;
-  padding: 1rem;
-  color: #fff;
+  align-items: center;
+  height: 5rem;
+  font-size: 1.2rem;
+  gap: 2rem;
+  text-align: center;
 }
 
-.Titel {
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+
+.nav-link:hover {
+  color: #ff3030;
+}
+
+.titel {
   font-size: 5rem;
   text-align: center;
-  margin: 4rem;
-  color: var(--primary-color);
+  margin: 5rem;
+  text-color: var(--text-color);
   font-family: "Lobster", sans-serif;
   font-weight: 400;
   font-style: normal;
+}
+
+.untertitel {
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 1rem;
+  color: var(--text-color);
+}
+
+.herobutton {
+  margin-top: 2rem;
 }
 
 .hero {
@@ -29,14 +58,18 @@ body {
   justify-content: center;
   text-align: center;
   height: calc(100vh - 5rem);
-  margin-top: 2rem;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("hero.jpg");
   background-size: cover;
   background-position: center;
 }
 
-.herobutton {
+.container {
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+.button {
   display: inline-block;
   padding: 1rem 2rem;
   margin-top: 4rem;
@@ -44,28 +77,82 @@ body {
   color: #fff;
   text-decoration: none;
   border: 1px solid #fff;
-  transition: all 0.3s ease;
+  transition: all 0.3s ease-in-out;
 }
 
-.herobutton:hover {
+.button:hover {
   background-color: transparent;
   color: #ff3030;
   border: 1px solid #ff3030;
+}
+
+.button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  margin-top: 4rem;
+  background-color: #ff3030;
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  transition: all 0.3s ease-in-out;
+}
+
+.button:hover {
+  background-color: transparent;
+  color: #ff3030;
+  border: 1px solid #ff3030;
+}
+
+.heading {
+  margin: 2rem 0 1rem 0;
+  width: fit-content;
+  color: var(--text-color);
+  border-bottom: 1px solid #ff3030;
+  text-transform: uppercase;
+}
+
+.about-text {
+  font-size: 1.2rem;
+  line-height: 1.5rem;
+  color: var(--text-color);
 }
 
 .menubutton {
-  display: inline-block;
-  padding: 1rem 2rem;
-  margin-top: 4rem;
-  background-color: #ff3030;
-  color: #fff;
-  text-decoration: none;
-  border: 1px solid #fff;
-  transition: all 0.3s ease;
+  margin-top: 2rem;
 }
 
-.menubutton:hover {
-  background-color: transparent;
-  color: #ff3030;
-  border: 1px solid #ff3030;
+@media only screen and (max-width: 600px) {
+  .Titel {
+    font-size: 3rem;
+    line-height: 3.5rem;
+  }
+}
+
+.untertitel {
+  font-size: 1.5rem;
+}
+
+.button {
+  padding: 1.2rem 2.5rem;
+}
+
+.about-text {
+  font-size: 1.2rem;
+}
+
+@media only screen and (min-width: 1000px) {
+  .nav-link {
+    gap: 4rem;
+  }
+
+  .Titel {
+    font-size: 6rem;
+    line-height: 6.5rem;
+  }
+}
+
+@media only screen and (min-width: 1400px) {
+  .container {
+    max-width: 1200px;
+  }
 }
