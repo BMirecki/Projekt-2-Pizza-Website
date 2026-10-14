@@ -34,7 +34,7 @@ body {
   font-size: 5rem;
   text-align: center;
   margin: 5rem;
-  text-color: var(--text-color);
+  color: var(--text-color);
   font-family: "Lobster", sans-serif;
   font-weight: 400;
   font-style: normal;
@@ -105,6 +105,30 @@ body {
   margin-top: 2rem;
 }
 
+.about-images {
+  width: 100%;
+  height: 800px;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.about-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-image-large {
+  width: 100%;
+  height: 100%;
+}
+.about-images-small {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  gap: 0.5rem;
+}
 @media only screen and (max-width: 600px) {
   .Titel {
     font-size: 3rem;
