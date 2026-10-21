@@ -90,6 +90,10 @@ body {
   border-bottom: 1px solid #ff3030;
   text-transform: uppercase;
 }
+.about {
+  display: grid;
+  gap: 2rem;
+}
 
 .about-text {
   font-size: 1.2rem;
