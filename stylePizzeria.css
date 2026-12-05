@@ -139,13 +139,6 @@ body {
   gap: 0.5rem;
 }
 
-@media only screen and (max-width: 600px) {
-  .titel {
-    font-size: 3rem;
-    line-height: 3.5rem;
-  }
-}
-
 .info-wrapper {
   padding: 2rem 0;
   margin: 3rem 0;
@@ -193,6 +186,13 @@ body {
 
 .day {
   color: var(--text-color);
+}
+
+@media only screen and (max-width: 600px) {
+  .titel {
+    font-size: 3rem;
+    line-height: 3.5rem;
+  }
 }
 
 @media only screen and (min-width: 1000px) {
