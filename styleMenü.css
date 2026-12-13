@@ -181,4 +181,8 @@ body {
   .menu-items {
     width: 1000px;
   }
+.hero {
+    height: 50rem;
+    background-position: center 75%;
+  }
 }
