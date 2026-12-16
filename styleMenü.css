@@ -62,7 +62,7 @@ body {
   height: calc(100vh - 5rem);
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("/images/outside.jpg");
+    url("./images/outside.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
