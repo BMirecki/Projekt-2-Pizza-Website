@@ -1,6 +1,6 @@
 # 🍕 Pizzeria Zero Day
 
-Pizzeria Zero Day ist ein fiktives Restaurant-Webprojekt.
+Pizzeria Zero Day ist ein fiktives Restaurant-Webprojekt https://bmirecki.github.io/Projekt-2-Pizza-Website/
 
 ## Projektübersicht
 
